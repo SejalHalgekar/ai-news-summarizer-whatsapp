@@ -140,9 +140,7 @@ python main.py
 
 <hr/>
 
-<h2>👩‍💻 Project Author</h2>
 
-**Sejal Halgekar**
 
 - GitHub: [SejalHalgekar](https://github.com/SejalHalgekar)
 
