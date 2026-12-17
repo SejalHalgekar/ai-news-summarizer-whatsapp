@@ -1,21 +1,36 @@
-# 📰 AI News Summarizer Agent with WhatsApp Integration
+ <h1 align="center">📰 AI News Summarizer Agent with WhatsApp Integration</h1>
 
-**An AI-powered multi-agent system that fetches, filters, summarizes and delivers news through WhatsApp.**
+<p align="center">
+  <strong>An AI-powered multi-agent system that fetches, filters, summarizes and delivers news through WhatsApp.</strong>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Multi--Agent-blueviolet?style=for-the-badge)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="news-media.webp" width="500" alt="News Media"/>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI-Multi--Agent-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
 
-## ✨ Overview
+<hr/>
+
+<h2>✨ Overview</h2>
 
 The AI News Summarizer Agent is a Python-based multi-agent application designed to automate the process of collecting and delivering news.
 
 The system uses specialized agents to fetch news articles, filter relevant content, generate concise summaries and send the summarized news through WhatsApp.
 
-## 🚀 Features
+<p align="center">
+  <img src="news-reader.webp" width="45%" alt="Newspaper Reader"/>
+  <img src="postman.jpeg" width="45%" alt="Postman Illustration"/>
+</p>
+
+The project focuses on automating news consumption and making information delivery more convenient.
+
+<h2>🚀 Features</h2>
 
 - **Automated News Fetching:** Retrieves news articles.
 - **News Filtering:** Filters articles based on relevance.
@@ -23,7 +38,7 @@ The system uses specialized agents to fetch news articles, filter relevant conte
 - **WhatsApp Integration:** Delivers summarized news through WhatsApp.
 - **Multi-Agent Architecture:** Divides the workflow into specialized agents.
 
-## 🤖 AI Agents
+<h2>🤖 AI Agents</h2>
 
 | Agent | Responsibility |
 |---|---|
@@ -32,7 +47,7 @@ The system uses specialized agents to fetch news articles, filter relevant conte
 | NewsSummarizerAgent | Generates concise summaries |
 | WhatsAppSenderAgent | Sends news summaries through WhatsApp |
 
-## 🏗️ System Workflow
+<h2>🏗️ System Workflow</h2>
 
 ```text
 News Sources
@@ -53,7 +68,7 @@ WhatsApp Sender Agent
 Summarized News Delivery
 ```
 
-## 🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
 
 | Category | Technology |
 |---|---|
@@ -62,7 +77,7 @@ Summarized News Delivery
 | Integration | WhatsApp |
 | Version Control | Git and GitHub |
 
-## 📁 Project Structure
+<h2>📁 Project Structure</h2>
 
 ```text
 ai-news-summarizer-whatsapp/
@@ -74,20 +89,23 @@ ai-news-summarizer-whatsapp/
 │   ├── whatsapp_sender.py
 │   └── __init__.py
 │
+├── news-media.webp
+├── news-reader.webp
+├── postman.jpeg
 ├── config.py
 ├── main.py
 └── README.md
 ```
 
-## ⚙️ Getting Started
+<h2>⚙️ Getting Started</h2>
 
-### Prerequisites
+<h3>Prerequisites</h3>
 
 - Python 3
 - pip
 - Required API credentials and configuration, if applicable
 
-### Installation
+<h3>Installation</h3>
 
 Clone the repository:
 
@@ -105,4 +123,33 @@ python -m venv venv
 Activate it on Windows:
 
 ```bash
-ven
+venv\Scripts\activate
+```
+
+Install dependencies (if `requirements.txt` is present):
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
+
+<hr/>
+
+<h2>👩‍💻 Project Author</h2>
+
+**Sejal Halgekar**
+
+- GitHub: [SejalHalgekar](https://github.com/SejalHalgekar)
+
+<hr/>
+
+<p align="center">
+  <strong>Making news consumption smarter, simpler and more accessible. 📰</strong>
+  <br/>
+  ⭐ If you found this project useful, consider giving it a star!
+</p>
